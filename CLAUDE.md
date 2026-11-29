@@ -19,6 +19,7 @@ Statische Webseite für GitHub Pages (kein Build-Schritt). Leser: Familie und Fr
 6. Entwurf zeigen und erst nach Rudolfs OK committen und pushen.
 
 ## Regeln
+- Zahlen ohne Rückfrage aktualisieren und veröffentlichen (Rudolfs Wunsch): Trainingswochen auf `training.html` (neue KW ergänzen), Jahressumme „2026 bis jetzt“ und „Seit Planstart“ auf `index.html` immer aus Strava nachziehen. Alle anderen Änderungen weiterhin erst nach OK.
 - Die eigene Rennroute bleibt bis zum Start geheim: vor dem 3. Juli 2027 keine Karten von Fahrten auf der geplanten Rennroute.
 - Farben: Hintergrund #FAFAF7, Text #1C1C1A, Akzent #C2410C, Strecke #E0662E. Schrift Inter und IBM Plex Mono.
 - Termine und Tracking-Link stehen gesammelt oben in `assets/site.js`.
