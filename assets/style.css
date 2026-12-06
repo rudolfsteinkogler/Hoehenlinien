@@ -47,3 +47,12 @@ html.race [data-race="off"] { display: none; }
   .karte .map { height: 420px; }
   .karte .map.tall { height: 560px; }
 }
+
+.karte .map.mini { height: 100%; border: 0; border-radius: 4px; background: #ECEAE3; }
+.mini-pin { position: relative; }
+.mini-pin i { position: absolute; left: -5px; top: -5px; width: 10px; height: 10px; border-radius: 50%; background: #1C1C1A; border: 2px solid #FAFAF7; }
+.mini-pin.peak i { left: -7px; top: -7px; width: 14px; height: 14px; background: #C2410C; }
+.mini-pin span { position: absolute; white-space: nowrap; font: 600 12px/1 Inter, sans-serif; color: #1C1C1A; text-shadow: 0 0 3px #FAFAF7, 0 0 3px #FAFAF7, 0 0 3px #FAFAF7; }
+.mini-pin.r span { left: 10px; top: -6px; }
+.mini-pin.l span { right: 10px; top: -6px; }
+.mini-pin.t span { left: 0; top: -24px; transform: translateX(-50%); }

@@ -42,8 +42,27 @@ async function loadMaps(nodes) {
   nodes.forEach(node => buildMap(node, DATA));
 }
 
+function buildMini(node, DATA) {
+  node.innerHTML = '<div class="map mini"></div>';
+  const map = L.map(node.querySelector('.map'), { zoomControl: false, dragging: false, scrollWheelZoom: false, doubleClickZoom: false, boxZoom: false, keyboard: false, touchZoom: false, tap: false, zoomSnap: 0.1 });
+  map.attributionControl.setPrefix(false);
+  L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png', { maxZoom: 17, attribution: '© OpenStreetMap · OpenTopoMap' }).addTo(map);
+  const P = [['Wien', 48.1847, 16.3122, 'r'], ['Passo Giau', 46.4833, 12.0539, 't'], ['Furkapass', 46.5727, 8.4152, 't'], ['Col du Galibier', 45.0637, 6.4088, 'l'], ['Nizza', 43.6950, 7.2650, 'r']];
+  L.polyline(P.map(p => [p[1], p[2]]), { color: '#1C1C1A', weight: 1.5, opacity: .55, dashArray: '3 6', interactive: false }).addTo(map);
+  RACE_TRACKS.forEach(r => {
+    L.polyline(DATA[r].lat.map((a, i) => [a, DATA[r].lon[i]]), { color: '#FFFFFF', weight: 6, opacity: .9, interactive: false }).addTo(map);
+    L.polyline(DATA[r].lat.map((a, i) => [a, DATA[r].lon[i]]), { color: SITE.routeColor, weight: 3.5, interactive: false }).addTo(map);
+  });
+  P.forEach((p, i) => {
+    const peak = i > 0 && i < 4;
+    L.marker([p[1], p[2]], { interactive: false, icon: L.divIcon({ className: '', iconSize: [0, 0], html: '<div class="mini-pin ' + p[3] + (peak ? ' peak' : '') + '"><i></i><span>' + p[0] + '</span></div>' }) }).addTo(map);
+  });
+  map.fitBounds(P.map(p => [p[1], p[2]]), { paddingTopLeft: [100, 34], paddingBottomRight: [44, 26] });
+}
+
 function buildMap(node, DATA) {
   const id = node.dataset.track;
+  if (id === 'mini') return buildMini(node, DATA);
   const all = id === 'all';
   const T = all ? null : DATA[id];
   const RC = SITE.routeColor;
