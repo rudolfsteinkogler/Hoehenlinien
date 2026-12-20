@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-label="Kilometer pro Monat 2026, aufgeteilt in Ergometer und Rennrad" font-family="Inter, Helvetica, Arial, sans-serif">
+<line x1="48" x2="712" y1="224" y2="224" stroke="#DDDBD3" stroke-width="1"/>
+<text x="40" y="228" text-anchor="end" font-size="12" font-family="IBM Plex Mono. monospace" fill="#8A887F">250</text>
+<line x1="48" x2="712" y1="157" y2="157" stroke="#DDDBD3" stroke-width="1"/>
+<text x="40" y="161" text-anchor="end" font-size="12" font-family="IBM Plex Mono. monospace" fill="#8A887F">500</text>
+<line x1="48" x2="712" y1="90" y2="90" stroke="#DDDBD3" stroke-width="1"/>
+<text x="40" y="94" text-anchor="end" font-size="12" font-family="IBM Plex Mono. monospace" fill="#8A887F">750</text>
+<line x1="48" x2="712" y1="24" y2="24" stroke="#DDDBD3" stroke-width="1"/>
+<text x="40" y="28" text-anchor="end" font-size="12" font-family="IBM Plex Mono. monospace" fill="#8A887F">1.000</text>
+<line x1="48" x2="712" y1="290" y2="290" stroke="#1C1C1A" stroke-width="1"/>
+<rect x="56.5" y="192.6" width="38" height="97.4" fill="#E0662E"/>
+<rect x="56.5" y="162.6" width="38" height="30.1" fill="#1C1C1A"/>
+<text x="75.5" y="157" text-anchor="middle" font-size="12" font-family="IBM Plex Mono, monospace" fill="#45443F">479</text>
+<text x="75.5" y="310" text-anchor="middle" font-size="13" fill="#45443F">Jän</text>
+<rect x="111.5" y="172.4" width="38" height="117.6" fill="#E0662E"/>
+<rect x="111.5" y="157.5" width="38" height="14.9" fill="#1C1C1A"/>
+<text x="130.5" y="152" text-anchor="middle" font-size="12" font-family="IBM Plex Mono, monospace" fill="#45443F">498</text>
+<text x="130.5" y="310" text-anchor="middle" font-size="13" fill="#45443F">Feb</text>
+<rect x="166.5" y="190.5" width="38" height="99.5" fill="#E0662E"/>
+<rect x="166.5" y="144.2" width="38" height="46.3" fill="#1C1C1A"/>
+<text x="185.5" y="138" text-anchor="middle" font-size="12" font-family="IBM Plex Mono, monospace" fill="#45443F">548</text>
+<text x="185.5" y="310" text-anchor="middle" font-size="13" fill="#45443F">Mär</text>
+<rect x="221.5" y="239.5" width="38" height="50.5" fill="#E0662E"/>
+<rect x="221.5" y="45.8" width="38" height="193.6" fill="#1C1C1A"/>
+<text x="240.5" y="40" text-anchor="middle" font-size="12" font-family="IBM Plex Mono, monospace" fill="#45443F">918</text>
+<text x="240.5" y="310" text-anchor="middle" font-size="13" fill="#45443F">Apr</text>
+<rect x="276.5" y="228.3" width="38" height="61.7" fill="#E0662E"/>
+<rect x="276.5" y="69.2" width="38" height="159.1" fill="#1C1C1A"/>
+<text x="295.5" y="63" text-anchor="middle" font-size="12" font-family="IBM Plex Mono, monospace" fill="#45443F">830</text>
+<text x="295.5" y="310" text-anchor="middle" font-size="13" fill="#45443F">Mai</text>
+<rect x="331.5" y="246.6" width="38" height="43.4" fill="#E0662E"/>
+<rect x="331.5" y="187.9" width="38" height="58.8" fill="#1C1C1A"/>
+<text x="350.5" y="182" text-anchor="middle" font-size="12" font-family="IBM Plex Mono, monospace" fill="#45443F">384</text>
+<text x="350.5" y="310" text-anchor="middle" font-size="13" fill="#45443F">Jun</text>
+<rect x="386.5" y="264.5" width="38" height="25.5" fill="#E0662E"/>
+<rect x="386.5" y="194.5" width="38" height="70.0" fill="#1C1C1A"/>
+<text x="405.5" y="189" text-anchor="middle" font-size="12" font-family="IBM Plex Mono, monospace" fill="#45443F">359</text>
+<text x="405.5" y="310" text-anchor="middle" font-size="13" fill="#45443F">Jul</text>
+<rect x="441.5" y="250.9" width="38" height="39.1" fill="#E0662E"/>
+<rect x="441.5" y="138.4" width="38" height="112.5" fill="#1C1C1A"/>
+<text x="460.5" y="132" text-anchor="middle" font-size="12" font-family="IBM Plex Mono, monospace" fill="#45443F">570</text>
+<text x="460.5" y="310" text-anchor="middle" font-size="13" fill="#45443F">Aug</text>
+<rect x="496.5" y="171.4" width="38" height="118.6" fill="#E0662E"/>
+<rect x="496.5" y="73.5" width="38" height="97.9" fill="#1C1C1A"/>
+<text x="515.5" y="67" text-anchor="middle" font-size="12" font-family="IBM Plex Mono, monospace" fill="#45443F">814</text>
+<text x="515.5" y="310" text-anchor="middle" font-size="13" fill="#45443F">Sep</text>
+<rect x="551.5" y="191.8" width="38" height="98.2" fill="#E0662E"/>
+<rect x="551.5" y="144.2" width="38" height="47.6" fill="#1C1C1A"/>
+<text x="570.5" y="138" text-anchor="middle" font-size="12" font-family="IBM Plex Mono, monospace" fill="#45443F">548</text>
+<text x="570.5" y="310" text-anchor="middle" font-size="13" fill="#45443F">Okt</text>
+<rect x="606.5" y="204.9" width="38" height="85.1" fill="#E0662E"/>
+<text x="625.5" y="199" text-anchor="middle" font-size="12" font-family="IBM Plex Mono, monospace" fill="#45443F">320</text>
+<text x="625.5" y="310" text-anchor="middle" font-size="13" fill="#45443F">Nov</text>
+<rect x="661.5" y="187.9" width="38" height="102.1" fill="#E0662E"/>
+<text x="680.5" y="182" text-anchor="middle" font-size="12" font-family="IBM Plex Mono, monospace" fill="#45443F">384</text>
+<text x="680.5" y="310" text-anchor="middle" font-size="13" fill="#45443F">Dez</text>
+</svg>
