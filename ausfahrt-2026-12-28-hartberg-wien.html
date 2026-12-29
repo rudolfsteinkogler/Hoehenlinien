@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hartberg → Wien – Höhenlinien</title>
+<meta name="description" content="Ausfahrt vom 28. Dezember 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="assets/site.js"></script>
+</head>
+<body>
+<header class="site-header"><div class="inner">
+<a class="logo" href="index.html"><b>Höhenlinien</b><span>WIEN → NIZZA 2027</span></a>
+<div class="nav-wrap">
+<nav class="site-nav" aria-label="Hauptnavigation"><a href="renntagebuch.html" data-diary-link>Renntagebuch</a><a href="drei-gipfel.html">Drei Gipfel</a><a href="kopfsache.html">Kopfsache</a><a href="training.html" aria-current="page">Training</a><a href="equipment.html">Equipment</a></nav>
+<a class="tracking" data-tracking aria-disabled="true" title="Das Live-Tracking startet mit dem Rennen am 3. Juli 2027">Live-Tracking ab 3. Juli</a>
+</div></div></header>
+<div style="max-width: 1120px; margin: 0 auto; padding: 24px 32px 0"><a href="training.html" style="font-size: 15px; color: #6B6A64">← Training</a></div>
+
+<article style="max-width: 880px; margin: 0 auto; padding: 48px 32px 96px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: #B8400D">Ausfahrt</p>
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #6B6A64">Montag, 28. Dezember 2026</p>
+</div>
+<h1 style="margin: 14px 0 0; font-size: 46px; line-height: 1.1; font-weight: 600; letter-spacing: -0.02em">Hartberg → Wien</h1>
+
+<div style="margin-top: 32px"><div class="karte" data-track="hartberg"></div></div>
+<div style="margin-top: 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px 32px">
+<div style="display: flex; gap: 14px; align-items: flex-start"><span style="flex: 0 0 26px; height: 26px; border-radius: 13px; background: #C2410C; color: #FFFFFF; font-size: 13px; font-weight: 600; display: flex; align-items: center; justify-content: center">1</span><div><p style="margin: 2px 0 0; font-size: 16px; font-weight: 600">Friedberg</p><p style="margin: 3px 0 0; font-size: 14px; line-height: 1.5; color: #45443F">Von Hartberg geht es zuerst nach Osten und über Grafenschachen hinauf nach Friedberg.</p></div></div>
+<div style="display: flex; gap: 14px; align-items: flex-start"><span style="flex: 0 0 26px; height: 26px; border-radius: 13px; background: #C2410C; color: #FFFFFF; font-size: 13px; font-weight: 600; display: flex; align-items: center; justify-content: center">2</span><div><p style="margin: 2px 0 0; font-size: 16px; font-weight: 600">Mönichkirchen am Wechsel</p><p style="margin: 3px 0 0; font-size: 14px; line-height: 1.5; color: #45443F">Höchster Punkt der Fahrt mit rund 970 m bei km 52.</p></div></div>
+<div style="display: flex; gap: 14px; align-items: flex-start"><span style="flex: 0 0 26px; height: 26px; border-radius: 13px; background: #C2410C; color: #FFFFFF; font-size: 13px; font-weight: 600; display: flex; align-items: center; justify-content: center">3</span><div><p style="margin: 2px 0 0; font-size: 16px; font-weight: 600">Abfahrt nach Aspang</p><p style="margin: 3px 0 0; font-size: 14px; line-height: 1.5; color: #45443F">Von Mönichkirchen hinunter nach Aspang, weiter durch das Pittental.</p></div></div>
+<div style="display: flex; gap: 14px; align-items: flex-start"><span style="flex: 0 0 26px; height: 26px; border-radius: 13px; background: #C2410C; color: #FFFFFF; font-size: 13px; font-weight: 600; display: flex; align-items: center; justify-content: center">4</span><div><p style="margin: 2px 0 0; font-size: 16px; font-weight: 600">Seebenstein und Wiener Becken</p><p style="margin: 3px 0 0; font-size: 14px; line-height: 1.5; color: #45443F">Ab Seebenstein flach über Sollenau, Münchendorf und Himberg bis in den Prater.</p></div></div>
+</div>
+<p style="margin: 14px 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #6B6A64">Strecke und Höhe aus Strava</p>
+
+<div style="margin-top: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); border-bottom: 1px solid #DDDBD3">
+<div style="padding: 18px 16px 18px 0"><p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #6B6A64">DISTANZ</p><p style="margin: 4px 0 0; font-size: 26px; font-weight: 600">163,9 km</p></div>
+<div style="padding: 18px 16px 18px 0"><p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #6B6A64">HÖHENMETER</p><p style="margin: 4px 0 0; font-size: 26px; font-weight: 600">1.245 m</p></div>
+<div style="padding: 18px 16px 18px 0"><p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #6B6A64">FAHRZEIT</p><p style="margin: 4px 0 0; font-size: 26px; font-weight: 600">6:16 h</p></div>
+<div style="padding: 18px 16px 18px 0"><p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #6B6A64">UNTERWEGS</p><p style="margin: 4px 0 0; font-size: 26px; font-weight: 600">6:31 h</p></div>
+<div style="padding: 18px 0 18px 0"><p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #6B6A64">SCHNITT</p><p style="margin: 4px 0 0; font-size: 26px; font-weight: 600">26,1 km/h</p></div>
+</div>
+
+<div style="max-width: 680px; margin-top: 40px; display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-size: 18px; line-height: 1.7; color: #2E2D29">Am 28. Dezember bin ich von Hartberg zurück nach Wien gefahren: über Friedberg und den Wechsel bei Mönichkirchen, hinunter nach Aspang und dann durchs Wiener Becken bis in den Prater.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.7; color: #2E2D29">Nach Wochen am Ergometer war es schön, wieder einmal draußen zu fahren. Es war meine erste Ausfahrt im Freien seit Ende Oktober, und es war alles dabei: Sonnenschein in der Steiermark und im Burgenland, Schneefall am Wechsel und Regen vom Wechsel bis nach Wien.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.7; color: #2E2D29">Mit der Fahrt war ich sehr zufrieden. Die Leistung im Flachen passt sehr gut, und auch mit der Dauer bin ich gut zurechtgekommen. In den Anstiegen gibt es noch Verbesserungspotenzial.</p>
+</div>
+<div style="margin-top: 40px; display: flex; flex-wrap: wrap; gap: 16px">
+<figure style="margin: 0; flex: 1 1 300px"><img src="fotos/hartberg-feldweg.jpg" alt="Asphaltierter Feldweg zwischen Wiesen und Äckern unter Wolken" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px"><figcaption style="margin-top: 8px; font-size: 14px; color: #6B6A64">Sonne am Vormittag, noch vor dem Wechsel.</figcaption></figure>
+<figure style="margin: 0; flex: 1 1 300px"><img src="fotos/kroisbach-landesgrenze.jpg" alt="Ortstafel Kroisbach Süd mit Schildern Steiermark und Burgenland" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px"><figcaption style="margin-top: 8px; font-size: 14px; color: #6B6A64">Kroisbach: Landesgrenze zwischen Burgenland und Steiermark.</figcaption></figure>
+</div>
+
+
+
+
+<div style="margin-top: 56px; padding-top: 20px; border-top: 1px solid #DDDBD3; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; font-size: 15px">
+<a href="training.html" style="color: #6B6A64">← Zurück zum Training</a>
+
+</div>
+</article>
+</body>
+</html>
